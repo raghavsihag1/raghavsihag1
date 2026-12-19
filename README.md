@@ -4,20 +4,19 @@
 
 </div>
 
-I study cybersecurity and spend most of my time figuring out how systems break, how businesses can automate repetitive work, and how websites actually get found on Google.
+I study cybersecurity and spend most of my time figuring out how systems break, how businesses can automate repetitive work, and how websites work under the hood.
 
-Right now I'm working with n8n automations, WordPress sites and SEO for real clients, and slowly building towards security research.
+Right now I'm working with n8n automations, web projects, and slowly building towards security research.
 
 ### What I work with
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql,git,github,vscode,wordpress,linux&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql,git,github,vscode,linux&theme=dark" alt="Tech stack" />
 </div>
 
 <div align="center">
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
 <img src="https://img.shields.io/badge/Cybersecurity-203A43?style=flat-square" alt="Cybersecurity" />
-<img src="https://img.shields.io/badge/SEO-2C5364?style=flat-square" alt="SEO" />
 </div>
 
 ### GitHub
@@ -35,7 +34,7 @@ Right now I'm working with n8n automations, WordPress sites and SEO for real cli
 
 - Building automation workflows with n8n
 - Learning security through labs and coursework
-- Running SEO and content for live client websites
+- Building for the web
 - Reading towards cybersecurity research
 
 <div align="center">
