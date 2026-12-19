@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A2E0E,50:E85D04,100:F48C06&height=180&section=header&text=Raghav%20Sihag&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Blockchain%20%C2%B7%20Cybersecurity%20%C2%B7%20Automation&descAlignY=64&descSize=17" width="100%" />
+# Raghav Sihag
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=F48C06&center=true&vCenter=true&width=560&lines=Blockchain+%C2%B7+Cybersecurity+%C2%B7+Automation;Python+%C2%B7+Rust+%C2%B7+Smart+Contracts" alt="Typing SVG" />
 
 </div>
+
 
 Cybersecurity student. I like figuring out how systems work, and how they break.
 
@@ -29,6 +32,4 @@ Cybersecurity student. I like figuring out how systems work, and how they break.
 <img src="https://raw.githubusercontent.com/raghavsihag1/raghavsihag1/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
 </div>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F48C06,50:E85D04,100:7A2E0E&height=100&section=footer" width="100%" />
-</div>
+
