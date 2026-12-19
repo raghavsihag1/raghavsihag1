@@ -7,6 +7,7 @@
 </div>
 
 
+Cybersecurity student. I like figuring out how systems work, and how they break.
 
 ### Stack
 
@@ -28,7 +29,7 @@
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/raghavsihag1/raghavsihag1/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
+<img src="https://raw.githubusercontent.com/raghavsihag1/raghavsihag1/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%" />
 </div>
 
 
