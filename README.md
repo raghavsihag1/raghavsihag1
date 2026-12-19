@@ -1,75 +1,43 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,50:2E7D9F,100:3AA99E&height=200&section=header&text=Raghav%20Sihag&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Cybersecurity%20%7C%20Automation%20%7C%20Web&descAlignY=62&descSize=18" width="100%" />
-
-<a href="https://github.com/raghavsihag1"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=2E7D9F&center=true&vCenter=true&width=680&lines=Cybersecurity+specialisation;Automation+with+n8n;Building+real+projects%2C+documented+honestly" alt="Typing SVG" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Raghav%20Sihag&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Cybersecurity%20%C2%B7%20Automation%20%C2%B7%20Web&descAlignY=64&descSize=17" width="100%" />
 
 </div>
 
----
+I study cybersecurity and spend most of my time figuring out how systems break, how businesses can automate repetitive work, and how websites actually get found on Google.
 
-## About
+Right now I'm working with n8n automations, WordPress sites and SEO for real clients, and slowly building towards security research.
 
-- B.Tech student specialising in **cybersecurity**
-- Interested in **security research, quantum cybersecurity** and secure systems
-- Exploring **business automation with n8n**
-- Hands-on experience with **WordPress and SEO** through live client website work
-- Focused on building a strong project portfolio and research profile
-
----
-
-## Tech Stack
+### What I work with
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql,git,github,vscode,wordpress,linux,vercel&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql,git,github,vscode,wordpress,linux&theme=dark" alt="Tech stack" />
 </div>
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
-<img src="https://img.shields.io/badge/Cybersecurity-1F3A5F?style=flat-square" />
-<img src="https://img.shields.io/badge/SEO-2E7D9F?style=flat-square" />
-
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/Cybersecurity-203A43?style=flat-square" alt="Cybersecurity" />
+<img src="https://img.shields.io/badge/SEO-2C5364?style=flat-square" alt="SEO" />
 </div>
 
----
-
-## GitHub Activity
+### GitHub
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=raghavsihag1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3AA99E&icon_color=2E7D9F&text_color=FFFFFF" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavsihag1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3AA99E&text_color=FFFFFF" alt="Top languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=raghavsihag1&theme=tokyonight&hide_border=true&background=0D1117&ring=3AA99E&fire=2E7D9F&currStreakLabel=3AA99E" alt="GitHub streak" />
-
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=raghavsihag1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2C9FB8&icon_color=2C9FB8&text_color=FFFFFF" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavsihag1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2C9FB8&text_color=FFFFFF" alt="Top languages" />
 </div>
 
-### Contribution Graph
-
 <div align="center">
-<img src="https://ghchart.rshah.org/2E7D9F/raghavsihag1" width="100%" alt="Contribution graph" />
+<img src="https://raw.githubusercontent.com/raghavsihag1/raghavsihag1/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
 </div>
 
----
+### Currently
 
-## Current Focus
-
-| Area | Focus |
-|---|---|
-| Automation | Practical n8n workflows for business use cases |
-| Cybersecurity | Security fundamentals, labs and defensive tools |
-| Development | Well-documented projects with clean READMEs |
-| Web & SEO | Live client websites and measurable optimisation |
-| Research | Cybersecurity and quantum security literature |
+- Building automation workflows with n8n
+- Learning security through labs and coursework
+- Running SEO and content for live client websites
+- Reading towards cybersecurity research
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3AA99E,50:2E7D9F,100:1F3A5F&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" />
 </div>
