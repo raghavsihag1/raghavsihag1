@@ -4,11 +4,12 @@
 
 </div>
 
+Cybersecurity student. I like figuring out how systems work, and how they break.
 
 ### Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,rust,solidity,ethereum,js,html,css,mysql,git,github,vscode,linux&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,rust,solidity,js,html,css,mysql,git,github,vscode,linux&theme=dark" alt="Tech stack" />
 </div>
 
 <div align="center">
