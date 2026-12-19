@@ -1,23 +1,38 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Raghav%20Sihag&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Cybersecurity%20%C2%B7%20Automation%20%C2%B7%20Web&descAlignY=64&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Raghav%20Sihag&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=AI%2FML%20%C2%B7%20Blockchain%20%C2%B7%20Cybersecurity&descAlignY=64&descSize=17" width="100%" />
 
 </div>
 
-I study cybersecurity and spend most of my time figuring out how systems break, how businesses can automate repetitive work, and how websites work under the hood.
+I study cybersecurity, and I'm spending the next six months building towards AI/ML and blockchain — not just learning both separately, but where they connect: verifiable AI, on-chain agents, and smart contracts that can actually reason.
 
-Right now I'm working with n8n automations, web projects, and slowly building towards security research.
+This profile is where that work lands, phase by phase.
 
-### What I work with
+### Stack I'm building
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql,git,github,vscode,linux&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql,git,github,vscode,linux,pytorch,tensorflow,solidity,ethereum&theme=dark" alt="Tech stack" />
 </div>
 
 <div align="center">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black" alt="Hardhat" />
+<img src="https://img.shields.io/badge/Chainlink-375BD2?style=flat-square&logo=chainlink&logoColor=white" alt="Chainlink" />
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/Cybersecurity-203A43?style=flat-square" alt="Cybersecurity" />
 </div>
+
+### The roadmap
+
+| Phase | Focus | Build |
+|---|---|---|
+| 1 · Foundations | Python, Git, maths, DSA basics | Small Python tools, clean READMEs |
+| 2 · ML + Blockchain basics | scikit-learn, Ethereum, consensus | Kaggle projects, first testnet transaction |
+| 3 · Deep learning + Solidity | PyTorch, smart contracts, Hardhat | Image classifier, deployed testnet contract |
+| 4 · Integration | Oracles, zkML concepts, AI agents | One flagship AI × blockchain project |
+| 5 · Capstone | Polish, open source, demo | Interview/pitch-ready project |
+| 6 · Launch | Interviews or startup validation | Applications, hackathons, grants |
 
 ### GitHub
 
@@ -30,12 +45,11 @@ Right now I'm working with n8n automations, web projects, and slowly building to
 <img src="https://raw.githubusercontent.com/raghavsihag1/raghavsihag1/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
 </div>
 
-### Currently
+### Weekly rhythm
 
-- Building automation workflows with n8n
-- Learning security through labs and coursework
-- Building for the web
-- Reading towards cybersecurity research
+- One DSA problem a day
+- Something pushed to GitHub every week
+- One piece of writing on what I learned
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" />
