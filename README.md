@@ -55,7 +55,7 @@
 ### Contribution Graph
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raghavsihag1&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=3AA99E&line=2E7D9F&point=FFFFFF&area=true" width="100%" alt="Contribution graph" />
+<img src="https://ghchart.rshah.org/2E7D9F/raghavsihag1" width="100%" alt="Contribution graph" />
 </div>
 
 ---
