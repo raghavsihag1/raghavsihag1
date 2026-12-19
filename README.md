@@ -7,7 +7,6 @@
 </div>
 
 
-Cybersecurity student. I like figuring out how systems work, and how they break.
 
 ### Stack
 
