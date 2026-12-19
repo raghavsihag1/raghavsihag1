@@ -17,8 +17,8 @@ jobs:
         with:
           github_user_name: raghavsihag1
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=E85D04&color_dots=#D9F2D0,#A7E8A0,#6FD67A,#3CB54A,#1E7A34
-            dist/github-contribution-grid-snake-dark.svg?color_snake=E85D04&color_dots=#D9F2D0,#A7E8A0,#6FD67A,#3CB54A,#1E7A34
+            dist/github-contribution-grid-snake.svg?color_snake=#E85D04&color_dots=#D9F2D0,#A7E8A0,#6FD67A,#3CB54A,#1E7A34
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#E85D04&color_dots=#D9F2D0,#A7E8A0,#6FD67A,#3CB54A,#1E7A34
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
