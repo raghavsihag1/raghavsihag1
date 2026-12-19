@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Raghav%20Sihag&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Cybersecurity%20%C2%B7%20Automation%20%C2%B7%20Web&descAlignY=64&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Raghav%20Sihag&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Blockchain%20%C2%B7%20Cybersecurity%20%C2%B7%20Automation&descAlignY=64&descSize=17" width="100%" />
 
 </div>
 
@@ -9,12 +9,13 @@ Cybersecurity student. I like figuring out how systems work, and how they break.
 ### Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql,git,github,vscode,linux&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,rust,solidity,ethereum,js,html,css,mysql,git,github,vscode,linux&theme=dark" alt="Tech stack" />
 </div>
 
 <div align="center">
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/Cybersecurity-203A43?style=flat-square" alt="Cybersecurity" />
+<img src="https://img.shields.io/badge/Smart%20Contracts-203A43?style=flat-square" alt="Smart Contracts" />
+<img src="https://img.shields.io/badge/Cybersecurity-2C5364?style=flat-square" alt="Cybersecurity" />
 </div>
 
 ### GitHub
