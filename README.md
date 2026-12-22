@@ -28,8 +28,6 @@ Cybersecurity student. I like figuring out how systems work, and how they break.
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavsihag1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F48C06&text_color=FFFFFF" alt="Top languages" />
 </div>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/raghavsihag1/raghavsihag1/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%" />
-</div>
+
 
 
