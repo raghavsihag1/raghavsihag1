@@ -21,12 +21,7 @@ Cybersecurity student. I like figuring out how systems work, and how they break.
 <img src="https://img.shields.io/badge/Cybersecurity-F48C06?style=flat-square" alt="Cybersecurity" />
 </div>
 
-### GitHub
 
-<div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=raghavsihag1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F48C06&icon_color=E85D04&text_color=FFFFFF" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavsihag1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F48C06&text_color=FFFFFF" alt="Top languages" />
-</div>
 
 
 
